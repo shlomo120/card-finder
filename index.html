@@ -52,9 +52,6 @@ header p{margin:10px 0 0;color:#c3dcd7;font-size:.9rem;max-width:34ch}
 .club small{font-size:.92em;font-weight:400}
 .only{margin:8px 0 0;font-size:.86rem;color:var(--mute)}
 .only a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--line)}
-.lw{position:relative;flex:none}
-.em{position:absolute;bottom:-7px;inset-inline-start:-6px;display:flex}
-.em span{width:23px;height:23px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-size:.8rem;line-height:1;margin-inline-end:-6px;font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif}
 .cap{margin:12px 0 0;font-size:.82rem;color:var(--mute)}
 .chip{width:26px;height:19px;border-radius:4px;background:#fff3d1;border:1px solid #b98316;position:relative}
 .chip::after{content:"";position:absolute;inset:5px 0;border-block:1px solid #b98316}
@@ -289,7 +286,7 @@ function card(e,rs){
   if(rest.length)lazy.set(e.i,()=>rest.map(r=>branch(r,e)).join(''));
   const body=rs.length?(ks.length>1?`<p class="cap">הסניפים לפי הרשימה של ${B.hever[0]} חבר</p>`:'')+rs.slice(0,show).map(r=>branch(r,e)).join('')+
     (rest.length?`<details><summary>${show?(rest.length>1?`עוד ${rest.length} סניפים`:'עוד סניף אחד'):`${rest.length} סניפים`}${ico('down')}</summary></details>`:''):'';
-  return `<article class="card" data-l="${esc(letter(e))}"><div class="top"><div class="lw"><div class="logo i-${e.e}">${e.l?`<img loading="lazy" decoding="async" alt="" src="${esc(e.l)}">`:''}</div><div class="em" aria-hidden="true">${ks.map(k=>`<span title="${esc(B[k][1])}">${B[k][0]}</span>`).join('')}</div></div>
+  return `<article class="card" data-l="${esc(letter(e))}"><div class="top"><div class="logo i-${e.e}">${e.l?`<img loading="lazy" decoding="async" alt="" src="${esc(e.l)}">`:''}</div>
 <div class="who"><h2><bdi>${esc(e.n)}</bdi></h2><div class="sub">${esc(e.c.join(', '))}</div></div>
 <button class="ib star" data-k="${esc(e.i)}" aria-pressed="${favs.has(e.i)}" aria-label="מועדף: ${esc(e.n)}">${ico('star')}</button></div>
 <div class="clubs">${clubs}</div>${onlyHtml}${links.length?`<div class="more">${links.join('')}</div>`:''}${body}</article>`;
