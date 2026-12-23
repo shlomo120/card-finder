@@ -23,6 +23,7 @@ A lightweight Hebrew web page for checking which businesses accept the prepaid c
 - **No warranty.** The site is provided "as is". To the extent permitted by law, the author is not liable for loss caused by relying on it.
 - **Trademarks** belong to their owners and are used for identification only.
 - **No license is granted** to reuse the business data or third-party names.
+- **Category icons** are Microsoft [Fluent Emoji](https://github.com/microsoft/fluentui-emoji), used under the [MIT license](fluent-emoji-LICENSE.txt).
 
 The site is in Hebrew. See the full [terms, privacy and accessibility page](https://shlomo120.github.io/card-finder/legal.html).
 
@@ -53,6 +54,7 @@ For corrections, accessibility problems or removal requests, [open an issue](htt
 - **ללא אחריות.** האתר ניתן כמו שהוא. במידה שהדין מתיר, היוצר אינו אחראי לנזק שנגרם מהסתמכות עליו.
 - **סימני המסחר** שייכים לבעליהם ומופיעים לזיהוי בלבד.
 - **לא ניתן רישיון** לשימוש חוזר בנתוני העסקים או בשמות של צדדים שלישיים.
+- **אייקוני הקטגוריות** הם [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) של Microsoft, ב[רישיון MIT](fluent-emoji-LICENSE.txt).
 
 הנוסח המלא נמצא בעמוד [תנאי שימוש, פרטיות ונגישות](https://shlomo120.github.io/card-finder/legal.html).
 
